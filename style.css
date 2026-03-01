@@ -1,0 +1,55 @@
+html {
+  background-color: rgb(253, 236, 238); 
+}
+body {
+    background-color: #ffffff;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  font-family: 'Poppins', sans-serif;
+  color: rgb(233, 94, 94);
+
+  max-width: 800px;
+  margin: 40px auto;
+  line-height: 1.6;
+
+  text-align: center;
+}
+
+ol, ul {
+  display: inline-block;
+  text-align: left;
+  padding: 0;            /* Removes the "Ghost Padding" on the left */
+  list-style-position: inside; /* Keeps numbers/bullets tucked in tight */
+}
+.topnav {
+  background-color: #ceeae7;
+  overflow: hidden;
+}
+.topnav a {
+  float: left;
+  color: #ffffff;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+.topnav a:hover {
+  background-color: #a7e4de;
+  color: rgb(255, 255, 255);
+}
+.topnav a.active {
+  background-color: #a7e4de;
+  color: white;
+}
+.profile-pic {
+  width: 200px;               /* Adjust this to your preferred size */
+  transition: transform 0.2s; /* Makes the scaling smooth over 0.3 seconds */
+  cursor: pointer;           /* Changes the mouse to a hand icon on hover */
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);      /* Makes the image 10% larger on hover */
+}
